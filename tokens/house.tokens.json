@@ -1,0 +1,24 @@
+{
+  "$description": "The house style's shape, type and motion, shared by native helpers and web pages. Colors are not here: native helpers use the system's own colors, so dark mode, the user's accent and Increase Contrast follow without code, and a web page keeps its own palette. Format: Design Tokens Format Module 2025.10. Edit this file, then run `swift tokens/generate.swift` to rewrite Sources/Stroma/Tokens.swift and tokens/house.css.",
+  "size": {
+    "$type": "dimension",
+    "banner-height": { "$value": { "value": 34, "unit": "px" }, "$description": "A banner's and a gauge's height." },
+    "padding": { "$value": { "value": 16, "unit": "px" }, "$description": "Space left and right of a banner's text." },
+    "edge-gap": { "$value": { "value": 8, "unit": "px" }, "$description": "Space between the menu bar and a banner." },
+    "corner-radius": { "$value": { "value": 10, "unit": "px" } },
+    "gauge-width": { "$value": { "value": 118, "unit": "px" }, "$description": "A gauge's fixed width: it never reflows." }
+  },
+  "type": {
+    "size": { "$type": "dimension", "$value": { "value": 13, "unit": "px" } },
+    "weight": { "$type": "fontWeight", "$value": "semi-bold" }
+  },
+  "motion": {
+    "$type": "duration",
+    "fade-in": { "$value": { "value": 200, "unit": "ms" } },
+    "fade-out": { "$value": { "value": 400, "unit": "ms" } },
+    "glide": { "$value": { "value": 400, "unit": "ms" }, "$description": "A fill moving to a new width or color." },
+    "crossfade": { "$value": { "value": 150, "unit": "ms" }, "$description": "Text or a symbol changing in place." },
+    "reward": { "$value": { "value": 300, "unit": "ms" }, "$description": "A fill growing before a reward fade." },
+    "reduce-motion-factor": { "$type": "number", "$value": 0.5, "$description": "Every duration is multiplied by this under Reduce Motion." }
+  }
+}
